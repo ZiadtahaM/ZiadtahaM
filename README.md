@@ -1,3 +1,5 @@
+**[All links in one place](https://ziadtaham.github.io/)** - portfolio, services and demos.
+
 # Ziad Taha
 
 **Full-stack developer building storefronts, attendance and education tools with Angular, NestJS and TypeScript.** Open to full-stack roles and freelance work.
