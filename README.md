@@ -10,7 +10,7 @@
 ## Currently working on
 
 
-- **Bayt** - WhatsApp quality scoring and coaching layer for Egyptian real-estate agencies. Private client work, demo on request.
+- **Bayt** - WhatsApp quality scoring and coaching layer for Egyptian real-estate agencies. Own product, private beta, demo on request.
 - **Akasia** - Arabic-first Angular 20 storefront for the Akasia gum-snack range: ten lazy-loaded routes, RTL by default, server-side rendering. Live at [akasiagum.com](https://akasiagum.com).
 - **[shop](https://github.com/ZiadtahaM/shop)** - Salla store fixes and ZATCA Phase 2 e-invoicing setup: scope, price and turnaround on one page. Arabic first.
 
@@ -52,7 +52,7 @@ Open:
 | **Akasia storefront** | Arabic-first Angular 20 storefront with RTL by default and server-side rendering. Live. | [Live](https://akasiagum.com) |
 | **ZATCA Salla bridge** | Sends Salla orders to ZATCA Phase 2 as compliant e-invoices. NestJS and TypeScript. | [Repo](https://github.com/ZiadtahaM/zatca-salla-bridge) |
 | **shop** | Salla store fixes and ZATCA Phase 2 setup, scoped and priced on one Arabic-first page. | [Repo](https://github.com/ZiadtahaM/shop) |
-| **Bayt** | WhatsApp quality scoring and coaching for real-estate agencies. Private client work, demo on request. | Demo on request |
+| **Bayt** | WhatsApp quality scoring and coaching for real-estate agencies. Own product, private beta, demo on request. | Demo on request |
 | **ecommerce-fullstack-app** | Angular 17 server-side-rendered storefront on a third-party commerce API. Frontend project, not a custom backend. | [Repo](https://github.com/ZiadtahaM/ecommerce-fullstack-app) |
 | **This portfolio site** | Static portfolio with the same projects and honest scope notes. | [Live](https://ziadtaham.github.io/ziad-taha-portfolio/) |
 
