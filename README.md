@@ -11,7 +11,7 @@
 
 
 - **Bayt** - WhatsApp quality scoring and coaching layer for Egyptian real-estate agencies. Own product, private beta, demo on request.
-- **Akasia** - Arabic-first Angular 20 storefront for the Akasia gum-snack range: ten lazy-loaded routes, RTL by default, server-side rendering. Live at [akasiagum.com](https://akasiagum.com).
+- **Akasia** - Arabic-first Angular 20 storefront for the Akasia gum-snack range: ten lazy-loaded routes, RTL by default, server-side rendering on the home, shop and pre-launch pages. Live at [akasiagum.com](https://akasiagum.com).
 - **[shop](https://github.com/ZiadtahaM/shop)** - Salla store fixes and ZATCA Phase 2 e-invoicing setup: scope, price and turnaround on one page. Arabic first.
 
 
@@ -48,7 +48,7 @@ Open:
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **Akasia storefront** | Arabic-first Angular 20 storefront with RTL by default and server-side rendering. Live. | [Live](https://akasia-premium.pages.dev) |
+| **Akasia storefront** | Arabic-first Angular 20 storefront with RTL by default and server-side rendering on the home, shop and pre-launch pages. Live. | [Live](https://akasia-premium.pages.dev) |
 | **Al-Baraa LMS** | Education administration prototype with prepaid lesson minutes & 1-click demo. | [Live Demo](https://al-baraa-platform-demo.pages.dev) |
 | **SubTrack SaaS Manager** | Cloudflare Edge SaaS license & subscription tracker. | [Live Demo](https://subtrack-saas-manager.pages.dev) |
 | **Lead-Gen AI Tool** | B2B lead audit & scraping worker on Cloudflare Pages (Hono + Vite). | [Live Demo](https://lead-gen-ai-tool-demo.pages.dev) |
