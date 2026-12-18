@@ -6,6 +6,8 @@
 
 **Full-stack developer working in Angular and NestJS: Arabic-first RTL storefronts, Salla and ZATCA e-invoicing, and brokerage CRM.** Open to full-stack roles and freelance work.
 
+**Proof you can open:** [case studies](https://ziadtaham.github.io/ziad-taha-portfolio/case-studies.html) · [open-source record](https://ziadtaham.github.io/ziad-taha-portfolio/work/open-source-record.html) · [every merged PR, with links](https://ziadtaham.github.io/ziad-taha-portfolio/contributions.html) · [CV](https://ziadtaham.github.io/Ziad-Taha-CV.pdf) · [writing](https://dev.to/ziadtaha)
+
 
 ## Currently working on
 
@@ -52,7 +54,7 @@ Open:
 | **Al-Baraa LMS** | Education administration prototype with prepaid lesson minutes & 1-click demo. | [Live Demo](https://al-baraa-platform-demo.pages.dev) |
 | **SubTrack SaaS Manager** | Cloudflare Edge SaaS license & subscription tracker. | [Live Demo](https://subtrack-saas-manager.pages.dev) |
 | **Lead-Gen AI Tool** | B2B lead audit & scraping worker on Cloudflare Pages (Hono + Vite). | [Live Demo](https://lead-gen-ai-tool-demo.pages.dev) |
-| **ZATCA Salla bridge** | Bridge from Salla and Zid orders to ZATCA Phase 2. Standard B2B invoices clear in the ZATCA sandbox; simplified B2C reporting still fails on signed-properties hashing, so I do not call it compliant yet. NestJS and TypeScript. | [Repo](https://github.com/ZiadtahaM/zatca-salla-bridge) |
+| **ZATCA Salla bridge** | Bridge from Salla and Zid orders to ZATCA Phase 2. Against the ZATCA sandbox on 13 December 2026: all six compliance documents accepted, a production CSID issued for the test VAT, standard B2B invoices cleared (202 / CLEARED), simplified B2C invoices reported (200 / REPORTED). Sandbox only - nothing tested against production Fatoora or a real taxpayer, so this is not a certification claim. NestJS and TypeScript. | [Repo](https://github.com/ZiadtahaM/zatca-salla-bridge) · [Overview](https://zatca-salla-bridge.vercel.app) |
 | **shop** | Salla store fixes and ZATCA Phase 2 setup, scoped and priced on one Arabic-first page. | [Repo](https://github.com/ZiadtahaM/shop) |
 | **Bayt** | WhatsApp quality scoring and coaching for real-estate agencies. Own product, private beta, demo on request. | Demo on request |
 | **ecommerce-fullstack-app** | Angular 17 server-side-rendered storefront on a third-party commerce API. Frontend project, not a custom backend. | [Repo](https://github.com/ZiadtahaM/ecommerce-fullstack-app) |
