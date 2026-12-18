@@ -52,7 +52,7 @@ Open:
 | **Al-Baraa LMS** | Education administration prototype with prepaid lesson minutes & 1-click demo. | [Live Demo](https://al-baraa-platform-demo.pages.dev) |
 | **SubTrack SaaS Manager** | Cloudflare Edge SaaS license & subscription tracker. | [Live Demo](https://subtrack-saas-manager.pages.dev) |
 | **Lead-Gen AI Tool** | B2B lead audit & scraping worker on Cloudflare Pages (Hono + Vite). | [Live Demo](https://lead-gen-ai-tool-demo.pages.dev) |
-| **ZATCA Salla bridge** | Sends Salla orders to ZATCA Phase 2 as compliant e-invoices. NestJS and TypeScript. | [Repo](https://github.com/ZiadtahaM/zatca-salla-bridge) |
+| **ZATCA Salla bridge** | Bridge from Salla and Zid orders to ZATCA Phase 2. Standard B2B invoices clear in the ZATCA sandbox; simplified B2C reporting still fails on signed-properties hashing, so I do not call it compliant yet. NestJS and TypeScript. | [Repo](https://github.com/ZiadtahaM/zatca-salla-bridge) |
 | **shop** | Salla store fixes and ZATCA Phase 2 setup, scoped and priced on one Arabic-first page. | [Repo](https://github.com/ZiadtahaM/shop) |
 | **Bayt** | WhatsApp quality scoring and coaching for real-estate agencies. Own product, private beta, demo on request. | Demo on request |
 | **ecommerce-fullstack-app** | Angular 17 server-side-rendered storefront on a third-party commerce API. Frontend project, not a custom backend. | [Repo](https://github.com/ZiadtahaM/ecommerce-fullstack-app) |
