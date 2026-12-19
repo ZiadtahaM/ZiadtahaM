@@ -12,8 +12,8 @@
 ## Currently working on
 
 
-- **Bayt** - WhatsApp quality scoring and coaching layer for Egyptian real-estate agencies. Own product, private beta, demo on request.
-- **Akasia** - Arabic-first Angular 20 storefront built for a Saudi retailer's gum-snack range: ten lazy-loaded routes, RTL by default, server-side rendering on the home, shop and pre-launch pages. Live at [akasiagum.com](https://akasiagum.com).
+- **Bayt** - WhatsApp quality scoring and coaching layer for Egyptian real-estate agencies. Own product, private beta, demo on request. [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/bayt.html).
+- **Akasia** - Arabic-first Angular 20 storefront built for a Saudi retailer's gum-snack range: ten lazy-loaded routes, RTL by default, server-side rendering on the home, shop and pre-launch pages. Live at [akasiagum.com](https://akasiagum.com). [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html).
 - **[shop](https://github.com/ZiadtahaM/shop)** - Salla store fixes and ZATCA Phase 2 e-invoicing setup: scope, price and turnaround on one page. Arabic first.
 
 
@@ -50,13 +50,13 @@ Open:
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **Akasia storefront** | Arabic-first Angular 20 storefront built for a Saudi retailer: RTL by default, server-side rendering on the home, shop and pre-launch pages. Live. | [Live](https://akasiagum.com) |
+| **Akasia storefront** | Arabic-first Angular 20 storefront built for a Saudi retailer: RTL by default, server-side rendering on the home, shop and pre-launch pages. Live. | [Live](https://akasiagum.com) · [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html) |
 | **Al-Baraa LMS** | Education administration prototype with prepaid lesson minutes & 1-click demo. | [Live Demo](https://al-baraa-platform-demo.pages.dev) |
 | **SubTrack SaaS Manager** | Cloudflare Edge SaaS license & subscription tracker. | [Live Demo](https://subtrack-saas-manager.pages.dev) |
 | **Lead-Gen AI Tool** | B2B lead audit & scraping worker on Cloudflare Pages (Hono + Vite). | [Live Demo](https://lead-gen-ai-tool-demo.pages.dev) |
 | **ZATCA Salla bridge** | Bridge from Salla and Zid orders to ZATCA Phase 2. Against the ZATCA sandbox on 13 Dec 2026: B2B invoices clear and simplified B2C invoices report with no errors. Sandbox only, no production or certification claim. NestJS and TypeScript. | [Repo](https://github.com/ZiadtahaM/zatca-salla-bridge) · [Overview](https://zatca-salla-bridge.vercel.app) |
 | **shop** | Salla store fixes and ZATCA Phase 2 setup, scoped and priced on one Arabic-first page. | [Repo](https://github.com/ZiadtahaM/shop) |
-| **Bayt** | WhatsApp quality scoring and coaching for real-estate agencies. Own product, private beta, demo on request. | Demo on request |
+| **Bayt** | WhatsApp quality scoring and coaching for real-estate agencies. Own product, private beta, demo on request. | [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/bayt.html) · Demo on request |
 | **ecommerce-fullstack-app** | Angular 17 server-side-rendered storefront on a third-party commerce API. Frontend project, not a custom backend. | [Repo](https://github.com/ZiadtahaM/ecommerce-fullstack-app) |
 | **This portfolio site** | Static portfolio with the same projects and honest scope notes. | [Live](https://ziadtaham.github.io/ziad-taha-portfolio/) |
 
