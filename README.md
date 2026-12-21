@@ -1,6 +1,6 @@
 **[Free: the client discovery sheet](https://ziadtaha.gumroad.com/l/ajrlpb)** - one page, 8 questions to ask a client before you quote. PDF and Word, free on Gumroad.
-**[Course: NestJS from zero, in Arabic](https://ziadtaha.gumroad.com/l/nestjs-arabic)** - ten chapters, written not filmed: working code in every chapter, from the first module to deploying on a server.
-**Offer: code `EARLY40`** - 40% off the course for 72 hours.
+**[Course: NestJS from zero, in Arabic](https://ziadtaha.gumroad.com/l/nestjs-arabic?code=EARLY40)** - ten chapters, written not filmed: working code in every chapter, from the first module to deploying on a server.
+**40% off for 72 hours** - the discount is already in that course link; it comes off at checkout and there is nothing to type.
 
 **[All links & live demos in one place](https://ziad-taha-links.pages.dev)** — [Interactive Solutions Showcase](https://ziad-taha-live-demos-custom-fit-systems-and-jhxycsndb4.openbot.site) | [Portfolio](https://ziadtaham.github.io/ziad-taha-portfolio/)
 
