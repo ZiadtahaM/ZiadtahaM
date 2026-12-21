@@ -1,6 +1,7 @@
 **[Free: the client discovery sheet](https://ziadtaha.gumroad.com/l/ajrlpb)** - one page, 8 questions to ask a client before you quote. PDF and Word, free on Gumroad.
 **[Course: NestJS from zero, in Arabic](https://ziadtaha.gumroad.com/l/nestjs-arabic?code=EARLY40)** - ten chapters, written not filmed: working code in every chapter, from the first module to deploying on a server.
 **40% off for 72 hours** - the discount is already in that course link; it comes off at checkout and there is nothing to type.
+**Kits for Egyptian freelancers** - proposals, invoices, accounts and content, each price written on its own page: [Payhip store](https://payhip.com/ZiadTahaFreelanceKits): a catalogue from $12 to $29, checkout opens once the payment account is connected · [Whop shop](https://whop.com/ziad-taha-freelance-kits/), from $6
 
 **[All links & live demos in one place](https://ziad-taha-links.pages.dev)** — [Interactive Solutions Showcase](https://ziad-taha-live-demos-custom-fit-systems-and-jhxycsndb4.openbot.site) | [Portfolio](https://ziadtaham.github.io/ziad-taha-portfolio/)
 
@@ -17,7 +18,7 @@
 
 
 - **Bayt** - WhatsApp quality scoring and coaching layer for Egyptian real-estate agencies. Own product, public beta on seeded demo data, billing not live. [Live beta](https://bayt-app-xi.vercel.app) [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/bayt.html).
-- **Akasia** - Arabic-first Angular 20 storefront built for a Saudi retailer's gum-snack range: ten lazy-loaded routes, RTL by default, prerendered home, shop and pre-launch pages. Live at [akasiagum.com](https://akasiagum.com). [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html).
+- **Akasia** - Arabic-first Angular 20 storefront built for a Saudi retailer's gum-snack range: ten lazy-loaded routes, RTL by default, prerendered home, shop and pre-launch pages. Live on the client's own site, [akasiagum.com](https://akasiagum.com). [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html).
 - **[shop](https://github.com/ZiadtahaM/shop)** - Salla store fixes and ZATCA Phase 2 e-invoicing setup: scope, price and turnaround on one page. Arabic first.
 
 
@@ -54,7 +55,7 @@ Open:
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **Akasia storefront** | Arabic-first Angular 20 storefront built for a Saudi retailer: RTL by default, prerendered home, shop and pre-launch pages. Live. | [Live](https://akasiagum.com) · [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html) |
+| **Akasia storefront** | Arabic-first Angular 20 storefront built for a Saudi retailer: RTL by default, prerendered home, shop and pre-launch pages. Live on the client's own site. | [Live](https://akasiagum.com) · [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html) |
 | **Al-Baraa LMS** | Education administration prototype with prepaid lesson minutes & 1-click demo. | [Live Demo](https://al-baraa-platform-demo.pages.dev) |
 | **SubTrack SaaS Manager** | Cloudflare Edge SaaS license & subscription tracker. | [Live Demo](https://subtrack-saas-manager.pages.dev) |
 | **Lead-Gen AI Tool** | B2B lead audit & scraping worker on Cloudflare Pages (Hono + Vite). | [Live Demo](https://lead-gen-ai-tool-demo.pages.dev) |
