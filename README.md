@@ -1,3 +1,7 @@
+**[Free: the client discovery sheet](https://ziadtaha.gumroad.com/l/ajrlpb)** - one page, 8 questions to ask a client before you quote. PDF and Word, free on Gumroad.
+**[Course: NestJS from zero, in Arabic](https://ziadtaha.gumroad.com/l/nestjs-arabic)** - ten chapters, written not filmed: working code in every chapter, from the first module to deploying on a server.
+**Offer: code `EARLY40`** - 40% off the course for 72 hours.
+
 **[All links & live demos in one place](https://ziad-taha-links.pages.dev)** — [Interactive Solutions Showcase](https://ziad-taha-live-demos-custom-fit-systems-and-jhxycsndb4.openbot.site) | [Portfolio](https://ziadtaham.github.io/ziad-taha-portfolio/)
 
 
@@ -6,7 +10,7 @@
 
 **Full-stack developer working in Angular and NestJS: Arabic-first RTL storefronts, Salla and ZATCA e-invoicing, and brokerage CRM.** Open to full-stack roles and freelance work.
 
-**Proof you can open:** [case studies](https://ziadtaham.github.io/ziad-taha-portfolio/case-studies.html) · [open-source record](https://ziadtaham.github.io/ziad-taha-portfolio/work/open-source-record.html) · [every merged PR, with links](https://ziadtaham.github.io/ziad-taha-portfolio/contributions.html) · [CV](https://ziadtaham.github.io/Ziad-Taha-CV.pdf) · [writing](https://dev.to/ziadtaha)
+**Proof you can open:** [case studies](https://ziadtaham.github.io/ziad-taha-portfolio/case-studies.html) · [open-source record](https://ziadtaham.github.io/ziad-taha-portfolio/work/open-source-record.html) · [every merged PR, with links](https://ziadtaham.github.io/ziad-taha-portfolio/contributions.html) · [CV](https://ziadtaham.github.io/Ziad-Taha-CV-2026-12.pdf) · [writing](https://dev.to/ziadtaha)
 
 
 ## Currently working on
