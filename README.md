@@ -11,7 +11,7 @@
 
 **Full-stack developer working in Angular and NestJS: Arabic-first RTL storefronts, Salla and ZATCA e-invoicing, and brokerage CRM.** Open to full-stack roles and freelance work.
 
-**Proof you can open:** [case studies](https://ziadtaham.github.io/ziad-taha-portfolio/case-studies.html) · [open-source record](https://ziadtaham.github.io/ziad-taha-portfolio/work/open-source-record.html) · [every merged PR, with links](https://ziadtaham.github.io/ziad-taha-portfolio/contributions.html) · [CV](https://ziadtaham.github.io/ziad-taha-portfolio/Ziad-Taha-CV-2026-12.pdf) · [writing](https://dev.to/ziadtaha)
+**Proof you can open:** [case studies](https://ziadtaham.github.io/ziad-taha-portfolio/case-studies.html) · [open-source record](https://ziadtaham.github.io/ziad-taha-portfolio/work/open-source-record.html) · [every merged PR, with links](https://ziadtaham.github.io/ziad-taha-portfolio/contributions.html) · [CV](https://ziad-taha-links.pages.dev/cv/Ziad-Taha-CV.pdf) · [writing](https://dev.to/ziadtaha)
 
 
 ## Currently working on
