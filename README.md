@@ -18,7 +18,7 @@
 
 
 - **Bayt** - WhatsApp quality scoring and coaching layer for Egyptian real-estate agencies. Own product, public beta on seeded demo data, billing not live. [Live beta](https://bayt-app-xi.vercel.app) [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/bayt.html).
-- **Akasia** - Arabic-first Angular 20 storefront built for a Saudi retailer's gum-snack range: ten lazy-loaded routes, RTL by default, prerendered home, shop and pre-launch pages. Live on the client's own site, [akasiagum.com](https://akasiagum.com). [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html).
+- **Akasia** - Arabic-first Angular 20 storefront built for a Saudi retailer's gum-snack range: ten lazy-loaded routes, RTL by default, prerendered home, shop and pre-launch pages. Live on the client's own site. [Case study](https://ziadtaham.github.io/ziad-taha-portfolio/work/akasiagum-client.html).
 - **[shop](https://github.com/ZiadtahaM/shop)** - Salla store fixes and ZATCA Phase 2 e-invoicing setup: scope, price and turnaround on one page. Arabic first.
 
 
